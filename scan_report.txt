@@ -1,0 +1,601 @@
+Total occurrences: 419
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/bn/billing.php (1 matches) ===
+  L30: 'subscriber' => 'গ্রাহক',
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/bn/customers.php (1 matches) ===
+  L40: // Subscriber Information Card
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/bn/dashboard.php (1 matches) ===
+  L8: 'subscribers' => 'গ্রাহক',
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/bn/operations.php (1 matches) ===
+  L112: 'subscriber' => 'গ্রাহক',
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/bn/packages.php (1 matches) ===
+  L47: 'subscriber' => 'গ্রাহক',
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/bn/portal.php (1 matches) ===
+  L322: 'subscriber' => 'গ্রাহক',
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/en/areas.php (2 matches) ===
+  L6: 'subtitle' => 'Manage physical fiber coverage zones, sub-areas, and subscriber concentrations',
+  L14: 'total_subscribers' => 'Total Subscribers',
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/en/billing.php (6 matches) ===
+  L7: 'subtitle' => 'Manage monthly subscriber billing, invoices, and payment statuses',
+  L20: 'subscribers_pending' => 'Subscribers with pending bills',
+  L23: 'search_placeholder' => 'Search by invoice number, subscriber name, code...',
+  L30: 'subscriber' => 'Subscriber',
+  L46: 'generate_confirm' => 'Generate monthly bills for all active subscribers for :month?',
+  L70: 'income_ledger_subtitle' => 'Record and audit all inbound subscriber collections and miscellaneous revenue',
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/en/customers.php (17 matches) ===
+  L6: 'management' => 'Subscriber Management',
+  L8: 'register_new' => 'Register New Subscriber',
+  L11: 'edit_subscriber' => 'Edit Subscriber',
+  L12: 'subscriber_profile' => 'Subscriber Profile',
+  L15: 'search_label' => 'Search Subscriber',
+  L26: 'subscriber_details' => 'Subscriber Details',
+  L35: 'no_subscribers_found' => 'No Subscribers Found',
+  L37: 'empty_database' => 'Your subscriber database is currently empty. Register a customer to begin.',
+  L38: 'showing_subscribers' => 'Showing :from - :to of :total subscribers',
+  L40: // Subscriber Information Card
+  L41: 'subscriber_info' => 'Subscriber Information',
+  L53: 'network_credentials_desc' => 'Subscriber authentication protocol and IP/MAC network provisioning',
+  L99: 'confirm_delete' => 'Are you sure you want to delete subscriber :name?',
+  L124: 'portal_credentials_subtitle' => 'Subscriber self-service web portal authentication and security',
+  L126: 'portal_login_id_desc' => 'Subscribers can log in using their Primary Phone (:phone), Customer Code (:code), or PPPoE Username (:pppoe).',
+  L136: 'enter_password_to_create_portal' => 'Enter a password to create and activate a portal account for this subscriber.',
+  L175: 'no_onu_assigned_desc' => 'This subscriber line does not currently have an Optical Line Terminal (OLT) port or client ONU modem bound to their profile.',
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/en/dashboard.php (15 matches) ===
+  L6: 'subtitle' => 'Live subscriber metrics, collections overview, network telemetry, and system activities',
+  L7: 'register_subscriber' => 'Register Subscriber',
+  L8: 'subscribers' => 'Subscribers',
+  L9: 'telemetry_overview' => 'Subscriber & Financial Telemetry',
+  L10: 'telemetry_subtitle' => 'Real-time subscriber lifecycle metrics, revenue collections, and network core',
+  L11: 'total_subscribers' => 'Total Subscribers',
+  L15: 'active_subscribers' => 'Active Subscribers',
+  L40: 'subscribers_paid_today' => 'subscriber(s) paid today',
+  L42: 'paying_subscribers' => 'unique paying subscriber(s)',
+  L44: 'uncollected_arrears' => 'Uncollected subscriber invoice arrears',
+  L50: 'visual_subtitle' => 'Real-time collections trajectory, subscriber growth, and bill settlement distribution',
+  L72: 'no_allocations' => 'No subscriber allocations yet',
+  L104: 'no_customers_yet' => 'No subscribers registered yet.',
+  L113: 'today_recharged_desc' => 'Unique subscribers recharged or renewed today',
+  L174: 'sub_register' => 'New subscriber profile',
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/en/network.php (2 matches) ===
+  L19: 'monitoring_subtitle' => 'Real-time RouterOS health, subscriber sessions, and bandwidth activity',
+  L30: 'pppoe_title' => 'PPPoE Subscribers',
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/en/operations.php (4 matches) ===
+  L7: 'installations_subtitle' => 'Schedule, assign technicians, track materials, and complete subscriber fiber installations',
+  L21: 'subscriber_details' => 'Subscriber Details',
+  L97: 'tickets_subtitle' => 'Manage subscriber trouble tickets, fiber cuts, PPPoE/ONU complaints, and SLA resolution tracking',
+  L112: 'subscriber' => 'Subscriber',
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/en/packages.php (5 matches) ===
+  L6: 'subtitle' => 'Configure subscriber speed tiers, monthly pricing tariffs, and MikroTik queue profiles',
+  L15: 'assigned_subscribers' => 'Assigned Subscribers',
+  L44: 'change_requests_subtitle' => 'Review, approve, or reject subscriber broadband plan upgrade and downgrade requests',
+  L47: 'subscriber' => 'Subscriber',
+  L50: 'subscriber_note' => 'Subscriber Note',
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/en/portal.php (16 matches) ===
+  L6: 'subscriber_portal' => 'Subscriber Portal',
+  L7: 'subscriber_self_service' => 'Subscriber Self-Service Portal',
+  L39: 'subscriber_id' => 'Subscriber ID',
+  L82: 'overlay_no_router_desc' => 'No router is currently mapped to this subscriber or coverage zone. Live bandwidth statistics will appear automatically after a MikroTik router is configured.',
+  L85: 'overlay_offline_title' => 'Subscriber Offline',
+  L88: 'overlay_suspended_desc' => 'Subscriber line is administratively disconnected.',
+  L138: 'subscriber_offline' => 'Subscriber Offline',
+  L259: 'reference_subscriber_hint' => 'Send your payment using any of our verified personal accounts below. Always mention your Subscriber ID (:code) in the payment reference.',
+  L320: 'you_subscriber' => 'You (Subscriber)',
+  L322: 'subscriber' => 'Subscriber',
+  L344: 'my_profile_desc' => 'Comprehensive subscriber profile, live network telemetry, billing summary, and self-service account controls',
+  L347: 'subscriber_identification' => 'Subscriber Identification',
+  L348: 'subscriber_name' => 'Subscriber Name',
+  L393: 'protected_credential_notice' => 'Network credentials and routing configurations are securely managed by your network provider and cannot be modified from the subscriber portal.',
+  L426: 'subscriber_line_disconnected' => 'Subscriber line is administratively disconnected.',
+  L428: 'no_router_mapped_desc' => 'No router is currently mapped to this subscriber or coverage zone. Live bandwidth statistics will appear automatically after a MikroTik router is configured.',
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/en/recharge.php (9 matches) ===
+  L7: 'subtitle' => 'Extend subscriber internet validity, manage custom day recharges and pro-rata billing',
+  L22: 'customer' => 'Subscriber',
+  L23: 'select_customer' => 'Select Subscriber...',
+  L53: 'send_sms_help' => 'Send automated confirmation SMS with recharge details to subscriber mobile',
+  L86: 'view_customer_profile' => 'View Subscriber Profile',
+  L88: 'recharge_success' => 'Subscriber successfully recharged.',
+  L94: 'confirm_title' => 'Confirm Subscriber Recharge',
+  L101: 'service_config_help' => 'Review and configure subscriber PPPoE, package, custom billing rate, and validity terms for this renewal',
+  L106: 'monthly_bill_help' => 'Subscriber-specific monthly billing rate (leave empty or default for base package rate)',
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/lang/en/settings.php (1 matches) ===
+  L65: 'sms_subtitle' => 'Configure telecommunication SMS API gateways, subscriber event triggers, and message templates',
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/areas/create.blade.php (1 matches) ===
+  L62: Unique subscriber routing tag.
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/areas/edit.blade.php (2 matches) ===
+  L15: <p class="page-desc" style="margin-bottom: 0;">Modify {{ $area->name }} (Currently covering {{ $area->customers_count }} subscribers)</p>
+  L70: Unique identifier used in subscriber tagging.
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/areas/show.blade.php (13 matches) ===
+  L30: {{ $area->description ?: 'Physical fiber distribution loop and subscriber concentration POP.' }}
+  L49: <!-- Total Subscribers -->
+  L52: Total Subscribers
+  L62: <!-- Active Subscribers -->
+  L130: <!-- Left Column: Subscribers Roster Table -->
+  L136: Zone Subscribers Roster
+  L139: Subscribers currently mapped to this geographical zone
+  L143: {{ $subscribers->total() }} Listed
+  L177: <th>Subscriber</th>
+  L186: @forelse($subscribers as $customer)
+  L241: <div class="empty-title">No Subscribers In This Area</div>
+  L251: @if($subscribers->hasPages())
+  L253: {{ $subscribers->links() }}
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/bills/create.blade.php (12 matches) ===
+  L16: <p class="page-subtitle" style="margin-bottom:0;">Issue an individual or ad-hoc invoice for a specific subscriber</p>
+  L65: {{-- SUBSCRIBER SELECT --}}
+  L68: Select Subscriber <span class="mbill-required">*</span>
+  L75: <option value="">— Choose Subscriber —</option>
+  L234: <span class="mbill-preview-label">Subscriber</span>
+  L235: <span class="mbill-preview-val" id="preview-subscriber">—</span>
+  L417: /* Subscriber select with icon */
+  L694: // Update preview subscriber name
+  L695: document.getElementById('preview-subscriber').textContent =
+  L699: document.getElementById('preview-subscriber').textContent = '—';
+  L723: // Restore subscriber preview if form had old values (after validation failure)
+  L728: document.getElementById('preview-subscriber').textContent =
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/bills/index.blade.php (14 matches) ===
+  L176: <col class="col-subscriber">
+  L191: <th>{{ __('billing.subscriber') }}</th>
+  L213: <div class="subscriber-name">{{ $bill->customer->full_name ?? 'N/A' }}</div>
+  L214: <div class="subscriber-meta">
+  L324: <h3 class="modal-title" id="modal-title">Generate Monthly Subscriber Bills</h3>
+  L334: This automated job generates monthly invoices for all eligible active and suspended subscribers across your network.
+  L602: Bill#    10% | Subscriber 15% | Period  7% | Package 10%
+  L607: .col-subscriber { width: 15%; min-width: 0; }
+  L660: /* Subscriber — name on line 1, code+phone on line 2 */
+  L661: .subscriber-name {
+  L671: .subscriber-meta {
+  L794: .col-bill-num, .col-subscriber, .col-period, .col-package,
+  L800: .subscriber-name,
+  L801: .subscriber-meta,
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/bills/show.blade.php (2 matches) ===
+  L188: {{-- ===== RIGHT: SUBSCRIBER PROFILE ===== --}}
+  L196: Subscriber Profile
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/customers/billing-cycle-change.blade.php (8 matches) ===
+  L15: <p class="page-desc">Safely adjust monthly invoice generation day (1–28) for subscribers without altering historical bills.</p>
+  L50: <input type="text" name="notes" class="rd-input" placeholder="e.g. Subscriber requested bill alignment with salary date">
+  L55: <button type="submit" class="rd-btn rd-btn-primary" id="apply-cycle-btn" onclick="return confirm('Are you sure you want to update the billing cycle day for all selected subscribers?');">
+  L72: <!-- Subscriber Selection Filter Card -->
+  L78: <label class="rd-label" style="font-size: 0.75rem;">Filter by Subscriber / Mobile</label>
+  L116: <!-- Subscriber Table -->
+  L125: <th>Subscriber ID</th>
+  L171: No subscribers found matching the criteria.
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/customers/bulk-date-extend.blade.php (9 matches) ===
+  L15: <p class="page-desc">Safely extend service validity dates for multiple subscribers with full authorization, validation, and audit trail.</p>
+  L76: <button type="submit" class="rd-btn rd-btn-primary" id="process-extend-btn" style="background: linear-gradient(135deg, #10b981, #059669); border-color: #059669;" onclick="return confirm('Are you sure you want to extend validity dates for all selected subscribers? This action will be audited.');">
+  L88: <span>Automatically restore <strong>Active</strong> status for subscribers whose accounts are currently Expired or Suspended.</span>
+  L97: <!-- Subscriber Filters -->
+  L103: <label class="rd-label" style="font-size: 0.75rem;">Search Subscriber</label>
+  L127: <option value="">All Subscribers</option>
+  L149: <!-- Subscriber List -->
+  L158: <th>Subscriber Code</th>
+  L224: No subscribers found matching the criteria.
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/customers/create.blade.php (12 matches) ===
+  L3: @section('title', 'Register Subscriber')
+  L7: <div class="subscriber-registration-header">
+  L14: <span style="color: var(--text-main); font-weight: 600;">Register Subscriber</span>
+  L16: <h1 class="page-title" style="margin: 0; font-size: 1.65rem; font-weight: 700; letter-spacing: -0.02em;">Register New Subscriber</h1>
+  L17: <p class="page-desc" style="margin: 0.35rem 0 0 0; font-size: 0.88rem; color: var(--text-muted);">Create subscriber profile, assign bandwidth package, and configure network credentials</p>
+  L32: <div class="subscriber-registration-grid">
+  L38: <!-- 1. Subscriber Information Card -->
+  L48: <div class="reg-card-title">Subscriber Information</div>
+  L154: placeholder="subscriber@domain.com"
+  L220: <div class="reg-card-subtitle">Subscriber authentication protocol and IP/MAC network provisioning</div>
+  L566: <div style="font-size: 0.86rem; font-weight: 600; color: var(--text-main);">Create Subscriber Portal Account</div>
+  L662: <span>Register &amp; Save Subscriber</span>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/customers/edit.blade.php (7 matches) ===
+  L3: @section('title', 'Edit Subscriber: ' . $customer->customer_code)
+  L7: <div class="subscriber-registration-header">
+  L12: <a href="{{ route('admin.customers.index') }}" style="color: var(--text-dim); text-decoration: none;">Subscribers</a>
+  L19: <h1 class="page-title" style="margin-bottom: 0;">Edit Subscriber Profile</h1>
+  L47: <div class="subscriber-registration-grid">
+  L51: <!-- Card 1: Subscriber Identity & Contact -->
+  L62: <p class="reg-card-subtitle">Subscriber personal identification and address details</p>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/customers/import/create.blade.php (11 matches) ===
+  L3: @section('title', 'Import Subscriber — ' . $username)
+  L7: <div class="subscriber-registration-header mb-4">
+  L20: Import &amp; Link Subscriber
+  L57: This action creates a local subscriber account and establishes the link to the existing PPPoE secret on <strong>{{ $router->name }}</strong>.
+  L70: <div class="subscriber-registration-grid">
+  L194: <!-- 2. LOCAL SUBSCRIBER IDENTITY & CONTACT -->
+  L205: <div class="reg-card-subtitle">Subscriber contact info and installation premises (Local ISP Database Only)</div>
+  L291: placeholder="subscriber@example.com"
+  L347: placeholder="Any operational or billing notes regarding this imported subscriber"
+  L509: <!-- 4. SUBSCRIBER SELF-SERVICE PORTAL ACCESS -->
+  L532: Allows subscriber to log in at <code>/login</code> to view bills and pay online.
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/customers/import/index.blade.php (3 matches) ===
+  L3: @section('title', 'Import MikroTik PPPoE Subscriber')
+  L58: This discovery tool executes <strong>only read queries</strong> (<code>/ppp/secret/print</code> &amp; <code>/ppp/active/print</code>). It will <strong>NEVER</strong> add, delete, edit, disable, or kick any subscriber on your live MikroTik router.
+  L249: <p class="reg-card-subtitle">Showing {{ count($secrets) }} subscriber secrets from {{ $selectedRouter?->name ?? 'router' }}</p>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/customers/index.blade.php (2 matches) ===
+  L39: <span style="color: var(--text-dim); font-size: 0.85rem;">({{ $customers->total() }} Subscribers)</span>
+  L114: <!-- Subscribers Data Table -->
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/customers/search.blade.php (5 matches) ===
+  L15: <p class="page-desc">Instant real-time lookup across subscriber IDs, names, mobile numbers, PPPoE accounts, and IP/MAC bindings.</p>
+  L113: <span class="rd-card-title">Matching Subscribers</span>
+  L124: <th>Subscriber Code</th>
+  L230: <h3 style="font-size: 1.15rem; font-weight: 600; color: var(--text-main); margin-bottom: 0.5rem;">No Subscribers Found</h3>
+  L249: Enter a Customer ID, Full Name, Contact Number, PPPoE Username, or MAC Address in the search box above to instantly find subscriber profiles.
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/customers/show.blade.php (27 matches) ===
+  L3: @section('title', 'Subscriber Profile: ' . $customer->customer_code)
+  L7: 1. ENTERPRISE SAAS SUBSCRIBER PROFILE - PREMIUM COVER & CENTERED IDENTITY
+  L17: <a href="{{ route('admin.customers.index') }}">Subscribers</a>
+  L24: <a href="{{ route('admin.customers.index') }}" class="rd-btn rd-btn-outline rd-btn-sm" title="Return to Subscriber Directory">
+  L34: <span>Edit Subscriber</span>
+  L42: @include('partials.subscriber-avatar', ['customer' => $customer])
+  L227: Polls /admin/network/subscriber-traffic/{id} every 4 seconds.
+  L355: <nav class="saas-tabs-nav" id="subscriber-tabs-nav" aria-label="Subscriber Profile Tabs">
+  L413: <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--text-main); margin: 0;">Subscriber Overview & Core Profile</h3>
+  L414: <p style="font-size: 0.8rem; color: var(--text-dim); margin-top: 0.15rem;">Consolidated subscriber summary and primary account parameters</p>
+  L674: <p style="font-size: 0.78rem; color: var(--text-dim); margin-top: 0.15rem;">Direct router binding and live PPPoE subscriber state</p>
+  L800: <p style="font-size: 0.78rem; color: var(--text-dim); margin-top: 0.15rem;">Subscriber authentication, IP assignment and zone binding</p>
+  L975: No billing records found for this subscriber.
+  L1048: No payment records logged for this subscriber yet.
+  L1241: No recharge records logged for this subscriber yet.
+  L1613: <h3 style="font-size: 1.1rem; font-weight: 700; color: var(--text-main); margin: 0;">Subscriber Contact &amp; Identification</h3>
+  L1670: <h3 style="font-size: 1.05rem; font-weight: 700; color: var(--text-main); margin: 0;">Subscriber Portal Access</h3>
+  L1761: No recent audit events recorded for this subscriber profile.
+  L1809: Update Subscriber Status
+  L1872: <span>Edit Subscriber Profile</span>
+  L1959: <textarea name="message" id="sms_notice_text" class="reg-input" rows="3" required placeholder="Type custom SMS notice or alert for subscriber..."></textarea>
+  L1986: Permanently delete this subscriber, unbind optical hardware, and revoke portal access. This action cannot be reversed.
+  L1989: <form action="{{ route('admin.customers.destroy', $customer) }}" method="POST" onsubmit="return confirm('Are you sure you want to permanently delete subscriber {{ $customer->full_name }} ({{ $customer->customer_code }})? This action cannot be reversed.');">
+  L1996: <span>Delete Subscriber Permanently</span>
+  L2107: LIVE BANDWIDTH MONITORING — SUBSCRIBER PROFILE
+  L2111: const API_URL          = '{{ route("admin.network.subscriber-traffic.show", $customer) }}';
+  L2209: offline:          { badge: 'badge-secondary', icon: '🔴', title: 'Subscriber Offline' },
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/dashboard.blade.php (11 matches) ===
+  L31: <a href="{{ route('admin.customers.index') }}" class="rd-btn rd-btn-outline" id="dashboard-subscribers-btn">
+  L35: <span>{{ __('dashboard.subscribers') }} ({{ number_format($customerStats['total']) }})</span>
+  L41: SECTION 2 — CORE SUBSCRIBER KPIs (Balanced 4x2 Grid)
+  L55: <!-- 1. Total Subscribers -->
+  L85: <!-- 2. Active Subscribers -->
+  L140: <span>{{ __('dashboard.subscribers') }}</span>
+  L252: <span>Subscribers awaiting line provisioning or first recharge</span>
+  L443: <!-- Outstanding Subscriber Dues -->
+  L836: <a href="{{ route('admin.network.pppoe.index') }}" class="telemetry-item" title="PPPoE Subscriber Sockets">
+  L1545: <span>{{ $ticket->customer->full_name ?? 'Subscriber' }}</span>
+  L1584: {{ $payment->customer->full_name ?? 'Subscriber' }}
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/exports/index.blade.php (4 matches) ===
+  L15: <p class="page-desc">Central data extraction station. Export operational, subscriber, bandwidth and financial datasets to CSV / Excel spreadsheets.</p>
+  L25: <h3 style="margin: 0; font-size: 1.1rem; color: var(--text-heading);">Subscriber Directory</h3>
+  L40: <!-- Subscriber Invoices Export -->
+  L48: Export subscriber monthly invoices, dues, discounts, billing cycles, payment statuses, and generated invoice dates.
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/finance/collections.blade.php (1 matches) ===
+  L18: <p class="page-subtitle" style="margin-bottom:0;">Consolidated directory of verified subscriber bill collections and payment receipts</p>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/finance/income.blade.php (3 matches) ===
+  L116: <input type="text" id="search" name="search" value="{{ request('search') }}" class="rd-input" placeholder="Txn #, reference, description, subscriber...">
+  L204: <th class="col-inc-sub">Subscriber / Source</th>
+  L264: <span class="inc-protected-badge" title="Subscriber payment entry cannot be deleted directly. Void payment instead.">
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/finance/summary.blade.php (4 matches) ===
+  L129: <span>Approved subscriber receipts</span>
+  L133: {{-- Metric 2: OUTSTANDING SUBSCRIBER DUE --}}
+  L136: <span class="stat-title">Outstanding Subscriber Due</span>
+  L539: <p class="empty-desc">Recent subscriber payments and operating expenditures will be logged here.</p>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/installations/create.blade.php (4 matches) ===
+  L43: <label class="rd-label">Subscriber <span style="color: var(--danger);">*</span></label>
+  L45: <option value="">Choose subscriber...</option>
+  L82: <option value="">Use subscriber area</option>
+  L113: Installation fee already collected upfront from subscriber
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/installations/edit.blade.php (2 matches) ===
+  L44: <label class="rd-label">Subscriber</label>
+  L108: Installation fee collected from subscriber
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/installations/show.blade.php (3 matches) ===
+  L32: <p class="page-desc" style="margin-top: 0.25rem; margin-bottom: 0;">Subscriber: <strong>{{ $installation->customer->full_name }}</strong> | Created: {{ $installation->created_at->format('M d, Y H:i') }}</p>
+  L106: Subscriber & Premises
+  L259: <textarea name="cancel_reason" class="rd-textarea" rows="3" placeholder="Subscriber cancelled, no fiber path, permission denied..." required></textarea>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/inventory/show.blade.php (1 matches) ===
+  L322: <option value="customer">Subscriber / Customer</option>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/network/hotspot/create.blade.php (1 matches) ===
+  L9: <p class="page-subtitle">Provision a captive portal subscriber or temporary guest account on RouterOS</p>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/network/monitoring/index.blade.php (6 matches) ===
+  L140: <p class="mon-empty-desc">Connect a MikroTik RouterOS gateway to enable live subscriber sessions, bandwidth monitoring, router health, PPPoE, and Hotspot statistics.</p>
+  L171: <span>Combined live subscriber sessions</span>
+  L521: {{-- ===== 7. ACTIVE SUBSCRIBER SESSIONS ===== --}}
+  L531: <span>Active Subscriber Sessions ({{ count($filteredSessions) }})</span>
+  L572: <h4 class="mon-empty-title">No Active Subscriber Sessions</h4>
+  L578: <h4 class="mon-empty-title">No Active Subscriber Sessions</h4>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/network/pppoe/create.blade.php (1 matches) ===
+  L47: <label class="form-label" for="customer_id">Bind to Subscriber (Optional)</label>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/network/pppoe/index.blade.php (4 matches) ===
+  L3: @section('title', 'PPPoE Subscriber Management')
+  L14: <h1 class="page-title" style="margin-bottom: 0.15rem;">PPPoE Subscribers</h1>
+  L177: <th>Subscriber Link</th>
+  L242: <form action="{{ route('admin.network.pppoe.disconnect', ['router' => $selectedRouter->id, 'username' => rawurlencode($sec['username'])]) }}" method="POST" class="d-inline" onsubmit="return confirm('Are you sure you want to disconnect {{ $sec['username'] }}?\nThe subscriber\'s active PPPoE session will be terminated.')">
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/network/pppoe/show.blade.php (18 matches) ===
+  L3: @section('title', 'PPPoE Subscriber — ' . $username)
+  L26: <span id="subscriber-live-badge" class="rd-badge {{ !empty($data['session']) ? 'badge-success' : 'badge-neutral' }}">
+  L28: <span id="subscriber-live-text">{{ !empty($data['session']) ? 'Online' : 'Offline' }}</span>
+  L41: <form action="{{ route('admin.network.pppoe.disconnect', ['router' => $router->id, 'username' => rawurlencode($username)]) }}" method="POST" class="d-inline" onsubmit="return confirm('Are you sure you want to disconnect {{ $username }}?\nThe subscriber\'s active PPPoE session will be terminated.')">
+  L118: <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); font-weight: 600;">Subscriber Download</span>
+  L125: Transmitted from router to subscriber
+  L134: <span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); font-weight: 600;">Subscriber Upload</span>
+  L141: Received by router from subscriber
+  L214: Subscriber Offline — No Live Traffic
+  L320: <p class="reg-card-subtitle">Local ISP billing and subscriber model integration</p>
+  L370: <form action="{{ route('admin.network.pppoe.unlink-customer', ['router' => $router->id, 'username' => rawurlencode($username)]) }}" method="POST" onsubmit="return confirm('Unlink subscriber {{ $data['customer']['full_name'] }} from this PPPoE secret?\n(The secret will remain intact on MikroTik)')">
+  L477: Subscriber Offline
+  L481: The subscriber account is provisioned in secrets but not currently connected.
+  L558: <strong>RouterOS Direction Mapping:</strong> TX = Traffic sent by router to subscriber (Subscriber Download). RX = Traffic received by router from subscriber (Subscriber Upload).
+  L572: <p style="font-size:0.8rem; color:var(--text-dim, #94a3b8); margin:0.2rem 0 0 0;">Bind MikroTik user <code>{{ $username }}</code> to a subscriber profile</p>
+  L699: const liveBadge = document.getElementById('subscriber-live-badge');
+  L700: const liveText = document.getElementById('subscriber-live-text');
+  L786: if (pollStatusText) pollStatusText.textContent = 'Subscriber Offline';
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/network/routers/create.blade.php (1 matches) ===
+  L16: <p class="rd-page-subtitle">Configure an API connection to a RouterOS device for subscriber provisioning and live monitoring</p>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/network/routers/index.blade.php (1 matches) ===
+  L226: <form action="{{ route('admin.routers.destroy', $router) }}" method="POST" class="d-inline" onsubmit="return confirm('Are you sure you want to remove this router? Subscribers assigned to this router will need to be reallocated.')" id="delete-router-{{ $router->id }}-form">
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/network/routers/show.blade.php (5 matches) ===
+  L349: <!-- Subscribers on Router Card -->
+  L353: <h3 class="card-title">Assigned Subscribers ({{ $router->customers->count() }})</h3>
+  L363: <p>No subscribers have been assigned to this router yet.</p>
+  L370: <th>Subscriber</th>
+  L424: <p style="font-size:.82rem;color:var(--text-muted);margin:.25rem 0 0;">Sends <code style="font-family:var(--font-mono);font-size:.8rem;">/system/reboot</code> to RouterOS. All connected subscriber sessions will be momentarily terminated.</p>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/olt/index.blade.php (1 matches) ===
+  L244: Configure your Huawei, ZTE, VSOL, BDCOM or SNMP-compatible Optical Line Terminal to monitor PON distribution and fiber subscribers.
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/olt/show.blade.php (1 matches) ===
+  L160: <th>Subscribers / ONUs</th>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/onus/create.blade.php (3 matches) ===
+  L15: <p class="page-desc" style="margin-bottom: 0;">Provision a new optical subscriber unit and bind it to a subscriber or PON port</p>
+  L34: ONU Identity & Subscriber Binding
+  L96: <label class="rd-label">Assign Subscriber</label>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/onus/index.blade.php (2 matches) ===
+  L15: <p class="page-desc" style="margin-bottom: 0;">Provision optical network units, assign subscribers, and monitor optical signal health</p>
+  L94: <th>Assigned Subscriber</th>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/onus/show.blade.php (6 matches) ===
+  L147: <!-- Subscriber Binding Card -->
+  L154: Assigned Subscriber
+  L191: <form action="{{ route('admin.onus.unassign', $onu) }}" method="POST" onsubmit="return confirm('Disconnect this ONU from the subscriber?');">
+  L194: Unassign Subscriber
+  L199: This ONU is not currently bound to any active subscriber. Select a customer below to bind:
+  L207: <option value="">Choose subscriber...</option>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/package-requests/index.blade.php (4 matches) ===
+  L64: <th>{{ __('packages.subscriber') }}</th>
+  L206: <!-- Subscriber Summary -->
+  L249: <span class="reg-meta-label">Subscriber Notes</span>
+  L360: document.getElementById('modalNotes').textContent = data.notes ? ('"' + data.notes + '"') : 'No subscriber notes submitted.';
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/packages/create.blade.php (1 matches) ===
+  L113: Enable this plan for subscriber registration and renewals
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/packages/edit.blade.php (2 matches) ===
+  L15: <p class="page-desc" style="margin-bottom: 0;">Modify {{ $package->name }} specifications (Assigned to {{ $package->customers_count }} subscribers)</p>
+  L121: Enable this plan for subscriber registration and renewals
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/packages/show.blade.php (10 matches) ===
+  L91: <!-- Active Subscribers -->
+  L99: <div class="pkg-stat-label">Assigned Subscribers</div>
+  L132: Applied to PPPoE secret profile upon subscriber assignment or request approval.
+  L158: Subscribers requesting switch to this plan.
+  L179: <!-- Subscribers Roster Table -->
+  L186: <span>Assigned Subscribers ({{ $package->customers_count }})</span>
+  L190: + Register Subscriber
+  L201: <p style="margin: 0; font-size: 1rem; font-weight: 600;">No subscribers currently assigned to this plan.</p>
+  L202: <p style="margin: 0.35rem 0 0 0; font-size: 0.85rem; color: var(--text-dim);">New subscribers can be assigned to this tier during registration or package upgrade.</p>
+  L209: <th>Subscriber ID</th>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/payments/create.blade.php (12 matches) ===
+  L16: <p class="page-subtitle" style="margin-bottom:0;">Record verified subscriber payments and update billing records</p>
+  L64: {{-- ── SECTION 1: SUBSCRIBER & INVOICE ALLOCATION ── --}}
+  L69: Subscriber &amp; Invoice Allocation
+  L75: Select Subscriber <span class="mpay-required">*</span>
+  L82: <option value="">— Select Subscriber —</option>
+  L267: <span class="mpay-approve-desc">Approve this payment immediately, update the subscriber balance, invoice due amount, and financial ledger.</span>
+  L308: <span class="mpay-sum-label">Subscriber</span>
+  L309: <span class="mpay-sum-val" id="sum-subscriber">—</span>
+  L501: /* Subscriber select with icon */
+  L886: document.getElementById('sum-subscriber').textContent = name;
+  L928: document.getElementById('sum-subscriber').textContent = '—';
+  L994: // Init summary from pre-selected subscriber and target invoice
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/payments/index.blade.php (1 matches) ===
+  L169: <th>{{ __('billing.subscriber') }}</th>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/payments/show.blade.php (8 matches) ===
+  L113: <span class="pay-detail-label">Subscriber Notes</span>
+  L147: Credits ৳{{ number_format($payment->amount, 2) }} to subscriber account, reduces outstanding balance, and creates an income ledger entry.
+  L156: onclick="return confirm('Approve payment of ৳{{ number_format($payment->amount, 2) }}? This will credit the subscriber account.')">
+  L175: Declines the transaction. Subscriber balance remains unchanged and rejection reason is recorded.
+  L240: {{-- Subscriber Profile Card --}}
+  L247: Subscriber Profile
+  L271: <a href="{{ route('admin.customers.show', $payment->customer) }}" class="rd-btn rd-btn-ghost w-100" id="view-subscriber-btn" style="font-size:.84rem;">
+  L275: View Subscriber Profile
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/recharges/create.blade.php (6 matches) ===
+  L35: {{-- LEFT COLUMN: SUBSCRIBER SELECTION & RECHARGE OPTIONS --}}
+  L38: {{-- 1. Subscriber Selection & Live Details --}}
+  L161: <span>Subscriber Service Terms &amp; Router Identity</span>
+  L684: // Populate service configuration fields from selected subscriber
+  L911: alert('Please select a subscriber first.');
+  L974: // Auto-initialize if subscriber was pre-selected
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/recharges/index.blade.php (1 matches) ===
+  L286: No subscriber recharge or renewal transactions match your current filters.
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/recharges/show.blade.php (3 matches) ===
+  L47: {{-- LEFT COLUMN: SUBSCRIBER & FINANCIAL BREAKDOWN --}}
+  L50: {{-- Subscriber Identity Card --}}
+  L57: <span>Subscriber Details</span>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/reports/advanced_balance.blade.php (2 matches) ===
+  L59: <span class="text-muted" style="font-size:0.75rem;">Recorded subscriber &amp; other revenues</span>
+  L86: <span class="text-muted" style="font-size:0.75rem;">Subscriber invoices in period</span>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/reports/bill_generate.blade.php (6 matches) ===
+  L51: <strong>Idempotent Protection:</strong> Bill generation will <strong>never</strong> generate duplicate invoices for any subscriber who already has an invoice for the target billing cycle.
+  L72: <form method="POST" action="{{ route('admin.bills.generate') }}" onsubmit="return confirm('Generate monthly subscriber bills for {{ $selectedMonth }}? Existing invoices will be safely preserved.');" class="d-inline">
+  L88: {{-- Subscriber Invoicing Readiness Metrics --}}
+  L92: <span class="text-muted small">Eligible Subscribers</span>
+  L108: <span class="text-muted" style="font-size:0.75rem;">Subscribers missing bill</span>
+  L135: <th>Subscriber</th>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/reports/btrc_export.blade.php (4 matches) ===
+  L73: BTRC Subscriber Compliance Directory
+  L74: <span class="badge bg-secondary ms-2">{{ $customers->total() }} Subscribers</span>
+  L82: <th>Subscriber Name</th>
+  L129: No subscriber records match the criteria.
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/reports/due_by_month.blade.php (4 matches) ===
+  L18: <p class="page-subtitle" style="margin-bottom:0;">Monthly subscriber dues audit, receivables tracking, and outstanding balance collections</p>
+  L76: <span class="text-muted" style="font-size:0.75rem;">Outstanding across {{ $dueBills->total() }} subscribers</span>
+  L85: Subscribers with Outstanding Due for {{ Carbon\Carbon::createFromFormat('Y-m', $selectedMonth)->format('F Y') }}
+  L94: <th>Subscriber</th>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/reports/expired_extended.blade.php (4 matches) ===
+  L18: <p class="page-subtitle" style="margin-bottom:0;">Monitoring subscribers with expired validity, upcoming disconnects, and temporary grace extensions</p>
+  L61: <span class="text-danger small fw-semibold">Total Overdue / Expired Subscribers</span>
+  L82: <th>Subscriber Name</th>
+  L142: No expired or extended subscribers found.
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/reports/income_report.blade.php (2 matches) ===
+  L18: <p class="page-subtitle" style="margin-bottom:0;">Detailed revenue auditing: Subscriber subscriptions, recharges, bandwidth sales, and manual fees</p>
+  L97: <th>Subscriber / Source</th>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/reports/index.blade.php (9 matches) ===
+  L243: <span class="stat-title">Total Subscribers</span>
+  L267: <div class="card-header">Top Areas by Subscriber Count</div>
+  L292: <div class="card-header">Top Packages by Subscriber Count</div>
+  L353: <tr><td colspan="8" class="text-center text-muted p-4">No subscribers found matching the filters.</td></tr>
+  L615: <th>Subscribers Assigned</th>
+  L697: <th class="text-center">Total Subscribers</th>
+  L933: <div class="stat-footer text-muted">Optical subscriber units</div>
+  L993: <div class="stat-footer text-muted">Recent lapsed subscribers</div>
+  L1050: <tr><td colspan="8" class="text-center text-muted p-4">No subscribers match the selected expiry window.</td></tr>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/reports/payment_history.blade.php (2 matches) ===
+  L18: <p class="page-subtitle" style="margin-bottom:0;">Chronological verification log of subscriber billing payments, channels, and transactions</p>
+  L95: <th>Subscriber</th>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/reports/print.blade.php (2 matches) ===
+  L172: <div class="summary-box-title">Total Subscribers</div>
+  L242: <th>Subscriber</th>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/reports/receipt_search.blade.php (2 matches) ===
+  L18: <p class="page-subtitle" style="margin-bottom:0;">Instant lookup of subscriber payment vouchers, invoices, and official printable receipts</p>
+  L56: <th>Subscriber Name</th>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/reports/running_month_due.blade.php (3 matches) ===
+  L73: <input type="text" name="search" class="form-control form-control-sm" placeholder="Search overdue subscribers..." value="{{ request('search') }}">
+  L90: <th>Subscriber Name</th>
+  L131: <p class="mb-0">All active subscribers have settled their invoices for {{ Carbon\Carbon::createFromFormat('Y-m', $currentMonth)->format('F Y') }}!</p>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/settings/index.blade.php (2 matches) ===
+  L228: <span><strong>Auto-suspend delinquent subscribers</strong> past grace period</span>
+  L259: Configure the manual payment instructions and merchant/personal numbers displayed to subscribers on their invoices and inside the Subscriber Portal.
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/settings/sms.blade.php (3 matches) ===
+  L170: <label style="font-weight: 700; color: var(--text-main);">1. New Subscriber Registration</label>
+  L176: <textarea name="sms_template_registration" form="sms-settings-form" class="form-control" rows="2">{{ $settings['sms_template_registration'] ?? 'Welcome to {isp_name}, {customer_name}! Your subscriber ID is {customer_id}. Subscribed Plan: {package_name}. Helpline: {support_phone}' }}</textarea>
+  L389: <li><code style="color: var(--cyan-fiber);">{customer_name}</code> - Subscriber's Full Name</li>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/sms/alerts.blade.php (5 matches) ===
+  L66: Notify subscribers whose validity or billing cycle is expiring within the next 3 days.
+  L70: <span style="font-size: 0.85rem; color: var(--text-main); margin-left: 0.35rem;">subscribers expiring in the next 3 days</span>
+  L73: <form action="{{ route('admin.sms.alerts.dispatch') }}" method="POST" onsubmit="return confirm('Send expiration notice to {{ $expiringCustomersCount }} subscribers?');">
+  L96: Broadcast an emergency notice or planned fiber maintenance notification to subscribers in an area.
+  L99: <form action="{{ route('admin.sms.alerts.dispatch') }}" method="POST" onsubmit="return confirm('Broadcast maintenance alert to selected subscribers?');">
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/technicians/show.blade.php (2 matches) ===
+  L115: <th>Subscriber</th>
+  L177: <th>Subscriber</th>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/tickets/create.blade.php (3 matches) ===
+  L15: <p class="page-desc" style="margin-bottom: 0;">Create a subscriber trouble ticket, report optical faults, or register billing queries</p>
+  L43: <label class="rd-label">Subscriber <span style="color: var(--danger);">*</span></label>
+  L93: <textarea name="description" class="rd-textarea" rows="4" placeholder="Provide full diagnostic details, symptoms, subscriber remarks..." required>{{ old('description') }}</textarea>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/tickets/edit.blade.php (2 matches) ===
+  L50: <!-- Subscriber Readonly Info -->
+  L53: <span style="font-size: 0.78rem; color: var(--text-dim); display: block;">Subscriber</span>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/tickets/index.blade.php (1 matches) ===
+  L117: <th>{{ __('operations.subscriber') }}</th>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/admin/tickets/show.blade.php (4 matches) ===
+  L141: <span class="rd-badge badge-neutral" style="margin-left: 0.4rem; font-size: 0.68rem;">Subscriber</span>
+  L186: Internal note (Hidden from subscriber)
+  L198: <!-- Right Column: Subscriber & Equipment Context -->
+  L202: <h3 class="rd-card-title">Subscriber Profile</h3>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/customer/dashboard.blade.php (1 matches) ===
+  L35: ROW 1: WELCOME HEADER / SUBSCRIBER ACTIONS
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/customer/profile/index.blade.php (3 matches) ===
+  L7: 1. SUBSCRIBER PROFILE - PREMIUM COVER & CENTERED IDENTITY HERO
+  L42: @include('partials.subscriber-avatar', ['customer' => $customer])
+  L550: <input type="email" name="email" class="form-control" value="{{ old('email', $user->email) }}" placeholder="subscriber@example.com">
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/customer/subscription_expired.blade.php (1 matches) ===
+  L52: The subscriber online self-service portal for <strong>{{ $tenant->name }}</strong> is temporarily undergoing system maintenance or license renewal.
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/customer/tickets/show.blade.php (1 matches) ===
+  L91: {{ $reply->user->id === auth()->id() ? __('portal.subscriber') : __('portal.technical_support') }}
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/onboarding/step2.blade.php (2 matches) ===
+  L12: Set up the mobile financial numbers (bKash, Nagad, Rocket), bank details, and cash instructions displayed to your subscribers on bills, customer portal, and recharge screens.
+  L47: <label class="rd-label" style="color: #e2e8f0;">Payment Instructions for Subscribers</label>
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/partials/customer-header.blade.php (4 matches) ===
+  L24: $custName   = auth()->user()?->name ?? 'Subscriber';
+  L30: <!-- Subscriber Line Status Indicator -->
+  L31: <div class="rd-badge {{ $custStatus === 'active' ? 'badge-success' : ($custStatus === 'suspended' ? 'badge-danger' : 'badge-warning') }}" title="Subscriber Line Status">
+  L93: {{ $headerCust?->customer_code ? $headerCust->customer_code : 'Subscriber' }}
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/partials/customer-sidebar.blade.php (1 matches) ===
+  L139: {{ auth()->user()->customer?->customer_code ?? 'SUBSCRIBER' }}
+
+=== FILE: C:\Users\DFIT\Desktop\WIFI/resources/views/partials/subscriber-avatar.blade.php (2 matches) ===
+  L1: <div class="saas-subscriber-avatar {{ $class ?? '' }}" title="{{ $customer->full_name ?? 'Subscriber Profile' }}">
+  L2: <img src="{{ asset('images/default-subscriber-avatar.png') }}" alt="{{ $customer->full_name ?? 'Subscriber Profile' }}" class="saas-avatar-img">
+
