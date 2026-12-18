@@ -1,0 +1,21 @@
+{
+    "$schema": "https://openapi.vercel.sh/vercel.json",
+    "version": 2,
+    "buildCommand": "rm -f bootstrap/cache/packages.php bootstrap/cache/services.php && npm install --no-audit --no-fund && npm run build",
+    "outputDirectory": "public",
+    "functions": {
+        "api/*.php": {
+            "runtime": "vercel-php@0.9.0"
+        }
+    },
+    "routes": [
+        {
+            "src": "/(.*\\.(?:css|js|ico|jpg|jpeg|png|gif|svg|woff|woff2|ttf|eot|webp|map|json|txt))",
+            "dest": "/$1"
+        },
+        {
+            "src": "/(.*)",
+            "dest": "/api/index.php"
+        }
+    ]
+}
